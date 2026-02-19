@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Ziplens — reach our Brooklyn team by phone, email, or message. We're here to help Monday–Saturday." />
+  <title>Contact Us | Ziplens</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zip<span>lens</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <h1>Contact Ziplens</h1>
+    <p>We're here to help. Reach out and we'll get back to you quickly.</p>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <!-- Left: Contact Form -->
+      <div class="contact-form-card">
+        <div class="card-header">
+          <h2>Send Us a Message</h2>
+        </div>
+        <div class="card-body">
+          <form
+            id="contactForm"
+            class="contact-form-body"
+            style="padding:0; box-shadow:none; background:transparent;"
+            action="mailto:support@ziplens.com"
+            method="POST"
+            enctype="text/plain"
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span style="color:var(--teal);">*</span></label>
+                <input type="text" id="contact-name" name="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address <span style="color:var(--teal);">*</span></label>
+                <input type="email" id="contact-email" name="email" placeholder="jane@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-phone">Phone Number <span style="color:var(--gray-400); font-weight:400;">(optional)</span></label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="(718) 555-0000" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span style="color:var(--teal);">*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                placeholder="Tell us what you need — a specific frame, lens brand, prescription question, order help, or anything else."
+                required
+              ></textarea>
+            </div>
+
+            <div class="consent-group" style="margin-top:20px;">
+              <label class="consent-label">
+                <input type="checkbox" name="sms_consent" />
+                <span class="consent-text">
+                  By checking this box, I agree to receive marketing and informational text
+                  messages (including order updates, promotions, and reminders) from Ziplens
+                  at the number provided. Message frequency varies. Msg &amp; data rates may
+                  apply. Reply STOP to unsubscribe, HELP for help. View our
+                  <a href="privacy-policy.html">Privacy Policy</a> and
+                  <a href="terms.html">Terms</a>.
+                </span>
+              </label>
+              <p class="form-note">
+                Consent is not a condition of purchase. We will never share your number with third parties for marketing.
+              </p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" style="margin-top:8px;">
+              Send Message
+            </button>
+          </form>
+
+          <!-- ===== SUCCESS MESSAGE ===== -->
+          <div id="formSuccess" style="display:none; text-align:center; padding:48px 16px 32px;">
+            <div style="
+              width: 72px;
+              height: 72px;
+              border-radius: 50%;
+              background: linear-gradient(135deg, rgba(0,188,212,0.15), rgba(0,188,212,0.06));
+              border: 2px solid rgba(0,188,212,0.3);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin: 0 auto 24px;
+              font-size: 30px;
+            ">✅</div>
+            <h3 style="
+              font-family: 'Poppins', sans-serif;
+              font-size: 1.45rem;
+              font-weight: 700;
+              color: var(--navy);
+              margin-bottom: 12px;
+            ">Message Sent!</h3>
+            <p style="
+              font-size: 15px;
+              color: var(--gray-600);
+              line-height: 1.75;
+              margin-bottom: 20px;
+              max-width: 340px;
+              margin-left: auto;
+              margin-right: auto;
+            ">
+              Thanks for reaching out — we'll get back to you within 1 business day.
+            </p>
+            <p style="font-size: 15px; color: var(--gray-700);">
+              📞 Need us sooner? Call
+              <a href="tel:7186661396" style="color:var(--teal); font-weight:600;">(718) 666-1396</a>
+            </p>
+            <button
+              id="resetFormBtn"
+              type="button"
+              style="
+                display: inline-block;
+                margin-top: 28px;
+                background: none;
+                border: none;
+                color: var(--teal);
+                font-size: 14px;
+                font-family: inherit;
+                cursor: pointer;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+                padding: 0;
+              "
+            >Send another message</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Contact Info -->
+      <div class="contact-info-card">
+        <div class="card-header">
+          <h2>Get in Touch</h2>
+        </div>
+        <div class="card-body">
+
+          <div class="contact-info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <div class="info-label">Address</div>
+              <p>90 Lawrence Ave #3<br />Brooklyn, NY 11230</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-content">
+              <div class="info-label">Phone</div>
+              <a href="tel:7186661396">(718) 666-1396</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-content">
+              <div class="info-label">Email</div>
+              <a href="mailto:support@ziplens.com">support@ziplens.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">🕐</div>
+            <div class="info-content">
+              <div class="info-label">Business Hours</div>
+              <div class="hours-table">
+                <span class="hours-day">Mon – Fri</span>
+                <span>9:00 am – 6:00 pm</span>
+                <span class="hours-day">Saturday</span>
+                <span>10:00 am – 4:00 pm</span>
+                <span class="hours-day">Sunday</span>
+                <span>Closed</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Zip<span>lens</span></a>
+        <p>
+          Brooklyn's trusted source for eyeglasses, contact lenses, and eye care products.
+          Quality vision solutions delivered fast, at prices that work for everyone.
+        </p>
+      </div>
+      <div class="footer-info">
+        <div>90 Lawrence Ave #3, Brooklyn, NY 11230</div>
+        <div><a href="tel:7186661396">(718) 666-1396</a></div>
+        <div><a href="mailto:support@ziplens.com">support@ziplens.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2025 Ziplens Corp. All rights reserved.</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Nav hamburger ──────────────────────────────────────────
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── Contact form submission ─────────────────────────────────
+    const contactForm  = document.getElementById('contactForm');
+    const formSuccess  = document.getElementById('formSuccess');
+    const resetFormBtn = document.getElementById('resetFormBtn');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Validate required fields via the browser's built-in API first
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+
+      // Swap form for success message (no scroll jump — same container)
+      contactForm.style.display = 'none';
+      formSuccess.style.display = 'block';
+    });
+
+    // "Send another message" restores the blank form
+    resetFormBtn.addEventListener('click', () => {
+      contactForm.reset();
+      consentError.style.display = 'none';
+      formSuccess.style.display  = 'none';
+      contactForm.style.display  = 'block';
+    });
+  </script>
+
+</body>
+</html>

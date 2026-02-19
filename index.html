@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ziplens — Brooklyn's trusted source for eyeglasses, contact lenses, and eye care products. Fast delivery, great prices, and expert service." />
+  <title>Ziplens | Eyeglasses &amp; Contacts in Brooklyn, NY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zip<span>lens</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="active">Home</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Brooklyn, New York</div>
+      <h1>See Clearly.<br /><span class="accent">Look Great.</span></h1>
+      <p class="hero-sub">
+        Brooklyn's trusted source for eyeglasses, contact lenses, and eye care products.
+        Quality frames, fast delivery, and prices that actually make sense.
+      </p>
+      <div class="hero-cta">
+        <a href="contact.html" class="btn btn-primary">Shop Now</a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES / SERVICES ===== -->
+  <section class="features">
+    <div class="container features-header">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Everything You Need for Better Vision</h2>
+      <p class="section-subtitle">
+        From designer frames to everyday essentials, Ziplens makes it easy to see your best without breaking the bank.
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">👓</div>
+        <h3>Eyeglasses &amp; Frames</h3>
+        <p>
+          Wide selection of designer and everyday frames for every face shape and budget.
+          Whether you prefer bold statement styles or classic minimalism, we carry it all.
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👁️</div>
+        <h3>Contact Lenses</h3>
+        <p>
+          Daily, monthly, and specialty lenses from top brands — with convenient, fast ordering.
+          Find your prescription contacts at competitive prices, delivered right to your door.
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Fast Delivery</h3>
+        <p>
+          Quick, reliable shipping directly to your home — Brooklyn and beyond.
+          Most orders ship within 1–2 business days so you're never waiting long to see clearly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews">
+    <div class="container">
+      <div style="text-align:center;">
+        <div class="section-label">Customer Reviews</div>
+      </div>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-subtitle">
+        Hundreds of Brooklyn neighbors trust Ziplens for their eye care needs. Here's what a few of them have to say.
+      </p>
+    </div>
+    <div class="reviews-grid" style="max-width:1200px; margin-left:auto; margin-right:auto; padding:0 24px;">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          "I was skeptical about ordering glasses online, but Ziplens completely changed my mind.
+          My frames arrived in just two days and the quality is better than anything I found in-store
+          for twice the price. I've already recommended them to my whole family."
+        </blockquote>
+        <div class="reviewer-name">Rachel M.</div>
+        <div class="reviewer-location">Flatbush, Brooklyn</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          "Finally a place that stocks my contact lens brand at a price that doesn't feel like robbery.
+          Reordering is super easy and they always ship fast. Customer service actually responded to my
+          question in under an hour — huge win."
+        </blockquote>
+        <div class="reviewer-name">Marcus T.</div>
+        <div class="reviewer-location">Crown Heights, Brooklyn</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>
+          "Ziplens has the best selection of frames I've found without going to a fancy optical boutique.
+          Ordered on Monday, had my glasses by Wednesday. The frames fit perfectly and the whole
+          experience was seamless from start to finish."
+        </blockquote>
+        <div class="reviewer-name">Diana L.</div>
+        <div class="reviewer-location">Borough Park, Brooklyn</div>
+      </div>
+    </div>
+    <div class="reviews-aggregate" style="padding: 0 24px;">
+      <div class="rating-badge">
+        <span class="stars">★★★★★</span>
+        <span>4.9 Stars on Google &nbsp;·&nbsp; 200+ Reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SMS OPT-IN ===== -->
+  <section class="sms-optin">
+    <div class="sms-optin-inner">
+      <div class="sms-optin-icon">💬</div>
+      <div class="section-label" style="display:inline-block;">Text Updates</div>
+      <h2>Stay in the Loop</h2>
+      <p class="section-subtitle">
+        Sign up for text updates on new arrivals, exclusive deals, and order notifications.
+        Be the first to know when something great lands.
+      </p>
+
+      <form class="optin-form" action="#" method="post" id="smsOptinForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="optin-name">Full Name</label>
+            <input type="text" id="optin-name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="optin-phone">Phone Number</label>
+            <input type="tel" id="optin-phone" name="phone" placeholder="(718) 555-0000" required />
+          </div>
+        </div>
+
+        <div class="consent-group">
+          <label class="consent-label">
+            <input type="checkbox" name="sms_consent" required />
+            <span class="consent-text">
+              By checking this box and submitting, I agree to receive marketing and informational text
+              messages (including order updates, promotions, and reminders) from Ziplens at the number
+              provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to
+              unsubscribe, HELP for help. View our
+              <a href="privacy-policy.html">Privacy Policy</a> and
+              <a href="terms.html">Terms</a>.
+            </span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Sign Me Up for Text Updates</button>
+
+        <p class="form-note">
+          Consent is not a condition of purchase. We will never share your number with third parties for marketing.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-banner-content">
+      <h2>Ready to See Better?</h2>
+      <p>
+        Browse our selection of frames and lenses, or get in touch with our team.
+        We're here Monday through Saturday to help you find exactly what you need.
+      </p>
+      <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Zip<span>lens</span></a>
+        <p>
+          Brooklyn's trusted source for eyeglasses, contact lenses, and eye care products.
+          Quality vision solutions delivered fast, at prices that work for everyone.
+        </p>
+      </div>
+      <div class="footer-info">
+        <div>90 Lawrence Ave #3, Brooklyn, NY 11230</div>
+        <div><a href="tel:7186661396">(718) 666-1396</a></div>
+        <div><a href="mailto:support@ziplens.com">support@ziplens.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2025 Ziplens Corp. All rights reserved.</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Close mobile nav when a link is clicked
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
